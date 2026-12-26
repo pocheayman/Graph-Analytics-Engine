@@ -1,0 +1,13 @@
+graph,algo,variant,median_ms,speedup_vs_cpu,check
+web-Google.txt,bfs,cpu,128.193,1.00,OK
+web-Google.txt,bfs,naive,17.472,7.34,OK
+web-Google.txt,bfs,warp,22.236,5.77,OK
+web-Google.txt,bfs,frontier,12.877,9.96,OK
+web-Google.txt,bfs,diropt,6.243,20.53,OK
+web-Google.txt,pr,cpu,1654.749,1.00,OK
+web-Google.txt,pr,push,313.337,5.28,OK
+web-Google.txt,pr,pull,140.806,11.75,OK
+web-Google.txt,pr,pull_warp,135.127,12.25,OK
+web-Google.txt,cc,cpu,164.031,1.00,OK
+web-Google.txt,cc,labelprop,61.934,2.65,OK
+web-Google.txt,cc,sv,43.259,3.79,OK

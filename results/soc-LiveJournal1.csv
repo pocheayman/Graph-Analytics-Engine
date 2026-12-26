@@ -1,0 +1,13 @@
+graph,algo,variant,median_ms,speedup_vs_cpu,check
+soc-LiveJournal1.txt,bfs,cpu,921.939,1.00,OK
+soc-LiveJournal1.txt,bfs,naive,74.400,12.39,OK
+soc-LiveJournal1.txt,bfs,warp,94.623,9.74,OK
+soc-LiveJournal1.txt,bfs,frontier,99.105,9.30,OK
+soc-LiveJournal1.txt,bfs,diropt,21.116,43.66,OK
+soc-LiveJournal1.txt,pr,cpu,12758.235,1.00,OK
+soc-LiveJournal1.txt,pr,push,2145.270,5.95,OK
+soc-LiveJournal1.txt,pr,pull,1003.907,12.71,OK
+soc-LiveJournal1.txt,pr,pull_warp,727.945,17.53,OK
+soc-LiveJournal1.txt,cc,cpu,1100.613,1.00,OK
+soc-LiveJournal1.txt,cc,labelprop,345.950,3.18,OK
+soc-LiveJournal1.txt,cc,sv,182.781,6.02,OK

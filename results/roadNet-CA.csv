@@ -1,0 +1,13 @@
+graph,algo,variant,median_ms,speedup_vs_cpu,check
+roadNet-CA.txt,bfs,cpu,70.433,1.00,OK
+roadNet-CA.txt,bfs,naive,65.765,1.07,OK
+roadNet-CA.txt,bfs,warp,1221.541,0.06,OK
+roadNet-CA.txt,bfs,frontier,18.360,3.84,OK
+roadNet-CA.txt,bfs,diropt,18.644,3.78,OK
+roadNet-CA.txt,pr,cpu,348.652,1.00,OK
+roadNet-CA.txt,pr,push,14.404,24.21,OK
+roadNet-CA.txt,pr,pull,15.558,22.41,OK
+roadNet-CA.txt,pr,pull_warp,106.852,3.26,OK
+roadNet-CA.txt,cc,cpu,59.285,1.00,OK
+roadNet-CA.txt,cc,labelprop,211.579,0.28,OK
+roadNet-CA.txt,cc,sv,6.148,9.64,OK
